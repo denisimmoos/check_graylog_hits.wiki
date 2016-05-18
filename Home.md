@@ -30,4 +30,20 @@ In this example it will look for the following:
 `sshd AND ( message:failed OR message:disconnecting )`
 
 
+## Configuration in icinga2
 
+> object CheckCommand "check_graylog_hits" {
+>         import "plugin-check-command"
+>         command = [ PluginDir + "/check_graylog_hits/check_graylog_hits.pl"  ]
+>         arguments = {
+>                 "-H"            = "$graylog_hits_address$"
+>                 "--minutes"     = "$graylog_hits_minutes$"
+>                 "--warning"     = "$graylog_hits_warning$"
+>                 "--critical"    = "$graylog_hits_critical$"
+>                 "-J"            = "$graylog_hits_json_file$"
+>         }
+>         vars.graylog_hits_address = "$address$"
+>         vars.graylog_hits_minutes = 60
+> }
+
+ 
