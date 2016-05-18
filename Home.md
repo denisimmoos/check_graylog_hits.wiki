@@ -2,7 +2,14 @@
 
 ## Usage:
 
-`# ./check_graylog_hits.pl --minutes 30 --warning 20 --critical 40 -H 10.122.30.40 --json-file templates/check_graylog_hits/sshd_anomalies.json`
+`# ./check_graylog_hits.pl -H hostname --minutes 30 --warning 20 --critical 40  --json-file templates/check_graylog_hits/sshd_anomalies.json`
+
+## -H / --hostname
+
+The hostname the script will lookup messages for.
+This is not necessarily the graylog server.
+
+> The graylog server is configured with the $Options{'graylog_ip'} inside the check_graylog_hits.pl script.
 
 ## --minutes
 
@@ -21,5 +28,8 @@ The JSON-File is fetched from graylog.
 In this example it will look for the following:
 
 `sshd AND ( message:failed OR message:disconnecting )`
+
+
+## In words
 
 
