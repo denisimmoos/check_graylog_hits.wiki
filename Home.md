@@ -32,18 +32,11 @@ In this example it will look for the following:
 
 ## Configuration in icinga2
 
-> object CheckCommand "check_graylog_hits" {
->         import "plugin-check-command"
->         command = [ PluginDir + "/check_graylog_hits/check_graylog_hits.pl"  ]
->         arguments = {
->                 "-H"            = "$graylog_hits_address$"
->                 "--minutes"     = "$graylog_hits_minutes$"
->                 "--warning"     = "$graylog_hits_warning$"
->                 "--critical"    = "$graylog_hits_critical$"
->                 "-J"            = "$graylog_hits_json_file$"
->         }
->         vars.graylog_hits_address = "$address$"
->         vars.graylog_hits_minutes = 60
-> }
+### icinga2/conf.d/commands/check_graylog_hits.conf
+![icinga2/conf.d/commands/check_graylog_hits.conf](https://i.imgsafe.org/ec4941a.png)
 
+
+### icinga2/conf.d/services/graylog_sshd_anomalies.conf
+
+![icinga2/conf.d/services/graylog_sshd_anomalies.conf](https://i.imgsafe.org/87a6c3f.png)
  
