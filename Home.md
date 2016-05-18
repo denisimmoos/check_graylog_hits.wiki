@@ -30,6 +30,4 @@ In this example it will look for the following:
 `sshd AND ( message:failed OR message:disconnecting )`
 
 
-## In words
-
 
