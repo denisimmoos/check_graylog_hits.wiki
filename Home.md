@@ -38,5 +38,5 @@ In this example it will look for the following:
 
 ### icinga2/conf.d/services/graylog_sshd_anomalies.conf
 
-![icinga2/conf.d/services/graylog_sshd_anomalies.conf](https://i.imgsafe.org/87a6c3f.png)
+![icinga2/conf.d/services/graylog_sshd_anomalies.conf](https://i.imgsafe.org/f5e358c.png)
  
