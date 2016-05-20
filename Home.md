@@ -11,7 +11,10 @@
 
 ## Usage:
 
-`# ./check_graylog_hits.pl -H hostname --minutes 30 --warning 20 --critical 40  --json-file templates/check_graylog_hits/sshd_anomalies.json`
+`# ./check_graylog_hits.pl -H hostname --minutes 30 --warning 20 --critical 40  --json-file templates/sshd_anomalies.json`
+
+You can place other .json files inside the templates/ directory. 
+
 
 ## -H / --hostname
 
