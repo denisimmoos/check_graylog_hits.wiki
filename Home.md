@@ -1,5 +1,14 @@
 # check_graylog_hits
 
+## Requirements:
+
+### CPAN: 
+* Sys::Syslog
+* DateTime
+* LWP::UserAgent
+* HTTP::Request
+* JSON
+
 ## Usage:
 
 `# ./check_graylog_hits.pl -H hostname --minutes 30 --warning 20 --critical 40  --json-file templates/check_graylog_hits/sshd_anomalies.json`
